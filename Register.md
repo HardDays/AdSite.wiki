@@ -16,7 +16,6 @@
 },
 
 "company": {
-    "id": 17,
     "name": "sddsds",
     "address": null,
     "other_address": null,
