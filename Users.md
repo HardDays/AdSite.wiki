@@ -24,7 +24,7 @@
 * 401 - Unauthorized
 
 # Get by id:
-**Route:** /users/<id>
+**Route:** /users/id
 
 **Request:** GET
 
@@ -33,7 +33,7 @@
 **Results:**
 
 `{
-    "id": 7,
+    "id": id,
     "email": "admin",
     "first_name": null,
     "last_name": null,
