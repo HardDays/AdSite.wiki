@@ -67,24 +67,8 @@
  "first_name": null,
  "last_name": null,
  "phone": null,
-},
-
-"company": {
-    "id": id,
-    "name": "kek",
-    "address": null,
-    "other_address": null,
-    "email": null,
-    "phone": null,
-    "opening_times": null,
-    "company_id": null,
-    "description": null,
-    "links": null,
-    "sub_category_id": 228
 }
 }`
-
-Company - optional, for client it not needed
 
 **Results:**
 
@@ -98,27 +82,6 @@ Company - optional, for client it not needed
     "phone": null,
     "created_at": "2017-06-03T13:41:19.778Z",
     "updated_at": "2017-06-03T13:41:19.778Z"
-},
-
-"company": {
-     "id": 1,
-    "name": "kek",
-    "address": null,
-    "other_address": null,
-    "email": null,
-    "phone": null,
-    "opening_times": null,
-    "company_id": null,
-    "description": null,
-    "links": null,
-    "created_at": "2017-06-02T17:26:00.879Z",
-    "updated_at": "2017-06-02T17:26:00.879Z",
-    "logo_file_name": null,
-    "logo_content_type": null,
-    "logo_file_size": null,
-    "logo_updated_at": null,
-    "user_id": 1,
-    "sub_category_id": 228
 }
 }
 `
