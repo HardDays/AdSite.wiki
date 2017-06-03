@@ -90,7 +90,7 @@ Company - optional, for client it not needed
 
 * 200 - Ok
 
-`"user": {
+`{"user": {
     "id": id,
     "email": "email",
     "first_name": null,
@@ -98,7 +98,8 @@ Company - optional, for client it not needed
     "phone": null,
     "created_at": "2017-06-03T13:41:19.778Z",
     "updated_at": "2017-06-03T13:41:19.778Z"
-}
+},
+
 "company": {
      "id": 1,
     "name": "kek",
@@ -118,6 +119,7 @@ Company - optional, for client it not needed
     "logo_updated_at": null,
     "user_id": 1,
     "sub_category_id": 228
+}
 }
 `
 
