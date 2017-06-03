@@ -5,14 +5,14 @@
 
 **Headers:** [Content-Type: application/json]
 
-**Body: **
+**Body:**
 
 `{ 
 "email": "kek", 
 "password": "cheburek"
 }`
 
-**Results: **
+**Results:**
 
 * 200 - Ok:
 
@@ -29,7 +29,7 @@
 
 **Headers:** [Authorization: token]
 
-**Results: **
+**Results:**
 
 * 200 - Ok
 
