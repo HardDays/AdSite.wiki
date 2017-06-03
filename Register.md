@@ -24,12 +24,12 @@
     "opening_times": null,
     "company_id": null,
     "description": null,
-    "links": null,
-    "sub_category_id": 1
+    "links": null
   }
  "agrements" : ["CJA", "CIF", "Courtier", "IOSB", "Carte_T"], 
  "expertises" : ["credit", "retraite", "placement", "allocation", "epargne", "investissement", 
-			  "defiscalisation", "immobilier", "assurance", "investissement_plaisir"]
+			  "defiscalisation", "immobilier", "assurance", "investissement_plaisir"],
+ "sub_category" : "classique" | "e_brooker" | "fintech" | "crowdfunding" | "lendfunding | "institutionnels"
 }
 }
 
