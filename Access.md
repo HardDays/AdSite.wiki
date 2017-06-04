@@ -15,7 +15,7 @@
 
 * 403 - Forbidden
 
-# Get myaccess: 
+# Get my access: 
 **Route:** /access/my_access
 
 **Request:** GET
