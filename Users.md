@@ -70,8 +70,16 @@
 
     "c_type": "both",
 
-    "sub_category": "fintech"
+    "sub_category": "fintech",
 
+    "agrements": [
+         "CJA"
+    ],
+
+    "expertises": [
+      "credit",
+      "retraite"
+    ]
   }
 
   },
@@ -155,6 +163,14 @@
 
     "sub_category": "fintech"
 
+     "agrements": [
+         "CJA"
+    ],
+
+    "expertises": [
+      "credit",
+      "retraite"
+    ]
   }
 
 }`
@@ -292,6 +308,15 @@ company, agrements, expertises - optional, if it's investor user
     "c_type": "both",
 
     "sub_category": "fintech"
+
+    "agrements": [
+         "CJA"
+    ],
+
+    "expertises": [
+      "credit",
+      "retraite"
+    ]
 
   }
 
@@ -438,6 +463,15 @@ company, agrements, expertises - optional, if it's investor user
     "c_type": "both",
 
     "sub_category": "fintech"
+
+    "agrements": [
+         "CJA"
+    ],
+
+    "expertises": [
+      "credit",
+      "retraite"
+    ]
 
   }
 
