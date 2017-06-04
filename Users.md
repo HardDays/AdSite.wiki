@@ -96,11 +96,7 @@
 
 * 200 - Ok
 
-`
 `{
-
-  {
-
     "id": 1,
 
     "email": "admin",
@@ -160,10 +156,8 @@
     "sub_category": "fintech"
 
   }
-  },
 
 }`
-`
 
 * 404 - Not found
 
@@ -179,31 +173,128 @@
 **Headers:** [Content-Type: application/json]
 
 **Body:**
+
 `{
-"user": {
- "email": "email",
- "password": "password",
- "first_name": null,
- "last_name": null,
- "phone": null,
-}
+
+  "user": {
+
+    "email": "admin",
+
+    "first_name": null,
+
+    "last_name": null,
+
+    "phone": null,
+
+  },
+
+ "company": {
+
+    "name": "sddsds",
+
+    "address": null,
+
+    "other_address": null,
+
+    "email": null,
+
+    "phone": null,
+
+    "opening_times": null,
+
+    "company_id": null,
+
+    "description": null,
+
+    "links": null,
+
+    "logo_file_name": null,
+
+    "logo_content_type": null,
+
+    "logo_file_size": null,
+
+    "logo_updated_at": null,
+
+    "c_type": "concepteur" | "conseiller" | "both",
+
+    "sub_category": "classique" | "e_brooker" | "fintech" | "crowdfunding" | "lendfunding | "institutionnels",
+
+  }
+
+ "expertises" : ["credit", "retraite", "placement", "allocation", "epargne", "investissement", "defiscalisation", "immobilier", "assurance", "investissement_plaisir"]
+
+"agrements" : ["CJA", "CIF", "Courtier", "IOSB", "Carte_T"]
 }`
+
+company, agrements, expertises - optional, if it's investor user
 
 **Results:**
 
-* 200 - Ok
+* 201 - Created
 
-`{"user": {
-    "id": id,
-    "email": "email",
+`{
+    "id": 1,
+
+    "email": "admin",
+
     "first_name": null,
+
     "last_name": null,
+
     "phone": null,
+
     "created_at": "2017-06-03T13:41:19.778Z",
-    "updated_at": "2017-06-03T13:41:19.778Z"
-}
-}
-`
+
+    "updated_at": "2017-06-03T13:41:19.778Z",
+
+    "company": {
+
+    "id": 24,
+
+    "name": "sddsds",
+
+    "address": null,
+
+    "other_address": null,
+
+    "email": null,
+
+    "phone": null,
+
+    "opening_times": null,
+
+    "company_id": null,
+
+    "description": null,
+
+    "links": null,
+
+    "created_at": "2017-06-04T10:41:03.401Z",
+
+    "updated_at": "2017-06-04T10:41:03.401Z",
+
+    "logo_file_name": null,
+
+    "logo_content_type": null,
+
+    "logo_file_size": null,
+
+    "logo_updated_at": null,
+
+    "user_id": 7,
+
+    "sub_category_id": 3,
+
+    "c_type_id": 3,
+
+    "c_type": "both",
+
+    "sub_category": "fintech"
+
+  }
+
+}`
 
 * 422 - Wrong parameters
 
