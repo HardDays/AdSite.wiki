@@ -1,5 +1,5 @@
 # Get all: 
-**Route:** /users
+**Route:** /users/all
 
 **Request:** GET
 
@@ -94,7 +94,7 @@
 * 403 - Forbidden
 
 # Get by id:
-**Route:** /users/id
+**Route:** /users/info/:id
 
 **Request:** GET
 
@@ -182,7 +182,7 @@
 * 403 - Forbidden
 
 # Get my info:
-**Route:** /my_info
+**Route:** /users/my_info
 
 **Request:** GET
 
@@ -270,7 +270,7 @@
 * 403 - Forbidden
 
 # Create:
-**Route:** /users
+**Route:** /users/create
 
 **Request:** POST
 
@@ -413,7 +413,7 @@ company, agrements, expertises - optional, if it's investor user
 * 422 - Wrong parameters
 
 # Update: 
-**Route:** /users/id
+**Route:** /users/update/:id
 
 **Request:** PUT
 
@@ -571,7 +571,7 @@ company, agrements, expertises - optional, if it's investor user
 * 403 - Forbidden
 
 # Delete: 
-**Route:** /users/id
+**Route:** /users/delete/:id
 
 **Request:** DELETE
 
