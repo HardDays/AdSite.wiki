@@ -9,17 +9,7 @@
 
 * 200 - Ok:
 
-`{
-  {
-    "id": 7,
-    "email": "admin",
-    "first_name": null,
-    "last_name": null,
-    "phone": null,
-    "created_at": "2017-06-03T13:41:19.778Z",
-    "updated_at": "2017-06-03T13:41:19.778Z"
-  },
-}`
+user entity
 
 * 401 - Unauthorized
 
