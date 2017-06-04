@@ -208,7 +208,7 @@
 
 * 404 - Not found
 
-# Update
+# Delete
 **Route:** /ads/delete/:id
 
 **Request:** DELETE
