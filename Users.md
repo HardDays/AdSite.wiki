@@ -225,6 +225,7 @@
  "expertises" : ["credit", "retraite", "placement", "allocation", "epargne", "investissement", "defiscalisation", "immobilier", "assurance", "investissement_plaisir"]
 
 "agrements" : ["CJA", "CIF", "Courtier", "IOSB", "Carte_T"]
+
 }`
 
 company, agrements, expertises - optional, if it's investor user
