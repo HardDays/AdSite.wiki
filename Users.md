@@ -101,6 +101,34 @@
 
 * 403 - Forbidden
 
+# Rate:
+**Route:** /users/rate/:id
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+"user_id" : 1,
+
+"rate" : 3
+
+}
+
+**Results:**
+
+* 200 - Ok
+
+* 409 - Already voted
+
+* 403 - Unauthorized
+
+* 422 - Wrong parameters
+
+
 # Get by id:
 **Route:** /users/info/:id
 
