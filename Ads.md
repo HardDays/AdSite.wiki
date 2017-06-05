@@ -7,6 +7,8 @@
 
 **Params:** ?offset=1&limit=10&title=title&description=descr&address=addr&c_type=both&sub_category=fintech&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF&user_id=1
 
+all parameters are optional, possible values for category, exp., agrement, c_type look in user registration
+
 **Results:**
 
 * 200 - Ok:
