@@ -73,6 +73,8 @@
 
     "c_type": "both",
 
+    "rate" : 4.3,
+
     "sub_category": "fintech",
 
     "agrements": [
