@@ -5,7 +5,7 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** ?offset=1&limit=10, optional
+**Params:** ?offset=1&limit=10&title=title&description=descr&address=addr&c_type=both&sub_category=fintech&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF&user_id=1
 
 **Results:**
 
@@ -44,9 +44,7 @@
 
 ...
 
-],
-
-"total_count":228
+]
 
 }
 `
