@@ -114,7 +114,7 @@
 * 403 - Forbidden
 
 # Update
-**Route:** /ads/update/:id
+**Route:** /news/update/:id
 
 **Request:** PUT
 
