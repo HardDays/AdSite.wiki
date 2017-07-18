@@ -320,6 +320,8 @@
 
     "email": "admin",
 
+    "password" : "password",
+
     "first_name": null,
 
     "last_name": null,
@@ -462,6 +464,8 @@ company, agrements, expertises - optional, if it's investor user
   "user": {
 
     "email": "admin",
+
+    "password" : "password",
 
     "first_name": null,
 
