@@ -350,14 +350,6 @@
 
     "links": null,
 
-    "logo_file_name": null,
-
-    "logo_content_type": null,
-
-    "logo_file_size": null,
-
-    "logo_updated_at": null,
-
     "c_type": "concepteur" | "conseiller" | "both",
 
     "sub_category": "classique" | "e_brooker" | "fintech" | "crowdfunding" | "lendfunding | "institutionnels",
