@@ -57,13 +57,7 @@
 
     "updated_at": "2017-06-04T10:41:03.401Z",
 
-    "logo_file_name": null,
-
-    "logo_content_type": null,
-
-    "logo_file_size": null,
-
-    "logo_updated_at": null,
+    "image_id": 1,
 
     "user_id": 7,
 
@@ -181,13 +175,7 @@
 
     "updated_at": "2017-06-04T10:41:03.401Z",
 
-    "logo_file_name": null,
-
-    "logo_content_type": null,
-
-    "logo_file_size": null,
-
-    "logo_updated_at": null,
+    "image_id": 1,
 
     "user_id": 7,
 
@@ -269,13 +257,7 @@
 
     "updated_at": "2017-06-04T10:41:03.401Z",
 
-    "logo_file_name": null,
-
-    "logo_content_type": null,
-
-    "logo_file_size": null,
-
-    "logo_updated_at": null,
+    "image_id": 1,
 
     "user_id": 7,
 
@@ -350,6 +332,8 @@
 
     "links": null,
 
+    "base64" : "bsdsadsad2",
+
     "c_type": "concepteur" | "conseiller" | "both",
 
     "sub_category": "classique" | "e_brooker" | "fintech" | "crowdfunding" | "lendfunding | "institutionnels",
@@ -409,13 +393,7 @@ company, agrements, expertises - optional, if it's investor user
 
     "updated_at": "2017-06-04T10:41:03.401Z",
 
-    "logo_file_name": null,
-
-    "logo_content_type": null,
-
-    "logo_file_size": null,
-
-    "logo_updated_at": null,
+    "image_id": 1,
 
     "user_id": 7,
 
@@ -487,13 +465,7 @@ company, agrements, expertises - optional, if it's investor user
 
     "links": null,
 
-    "logo_file_name": null,
-
-    "logo_content_type": null,
-
-    "logo_file_size": null,
-
-    "logo_updated_at": null,
+    "base64": "fddfdf",
 
     "c_type": "concepteur" | "conseiller" | "both",
 
@@ -566,13 +538,7 @@ company, agrements, expertises - optional, if it's investor user
 
     "updated_at": "2017-06-04T10:41:03.401Z",
 
-    "logo_file_name": null,
-
-    "logo_content_type": null,
-
-    "logo_file_size": null,
-
-    "logo_updated_at": null,
+    "image_id": 1,
 
     "user_id": 7,
 
