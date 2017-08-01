@@ -8,9 +8,7 @@
 **Results:**
 
 * 200 - Ok:
-`"{
-
-  ads": [
+`"[
 
   {
 
@@ -31,7 +29,6 @@
 
 ]
 
-}
 `
 
 # Get info ad: 
@@ -78,13 +75,10 @@
 `
 {
 
-"ad":{ 
   
    "title": "abcd", 
    
    "description" : "kek"
-
-}
 
 }
 `
@@ -125,13 +119,13 @@
 `
 {
 
-"ad":{ 
+
   
    "title": "abcd", 
    
    "description" : "kek"
 
-}
+
 
 }
 `
