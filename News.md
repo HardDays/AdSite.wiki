@@ -5,6 +5,8 @@
 
 **Headers:** [Authorization: token]
 
+**Params:** ?title=bbb&description=aaa&limit=10&offset=1, optional
+
 **Results:**
 
 * 200 - Ok:
