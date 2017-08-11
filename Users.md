@@ -5,7 +5,7 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** ?offset=1&limit=10, optional
+**Params:** ?first_name=aaa&last_name=kekeke&email=mail&offset=1&limit=10, optional
 
 **Results:**
 
