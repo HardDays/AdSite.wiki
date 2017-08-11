@@ -5,7 +5,7 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** ?first_name=aaa&last_name=kekeke&email=mail&offset=1&limit=10, optional
+**Params:** ?offset=1&limit=10&name=nnn&address=addr&other_address=dsdsds&email=mail&opening_times=123&company_id=ff111&c_type=both&sub_category=fintech&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF
 
 **Results:**
 
