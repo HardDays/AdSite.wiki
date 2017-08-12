@@ -5,9 +5,20 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** ?offset=1&limit=10&title=title&description=descr&address=addr&c_type=both&sub_category=fintech&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF&user_id=1
+**Params:** ?**Params:** Example: ?offset=1&limit=10&title=nnn&description=ffff&address=fff&c_type=both&sub_categories[]=fintech&sub_category[]=crowdfunding&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF
 
-all parameters are optional, possible values for category, exp., agrement, c_type look in user registration
+Possible values for
+
+c_type: "concepteur" | "conseiller" | "both"
+
+sub_categories, expertises, agrements can have multiple parameters defined via array (example above)
+
+sub_categories: "classique", "e_brooker", "fintech" , "crowdfunding" , "lendfunding , "institutionnels" 
+
+expertises : "credit", "retraite", "placement", "allocation", "epargne", "investissement", "defiscalisation", "immobilier", "assurance", "investissement_plaisir"
+
+agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
+
 
 **Results:**
 
