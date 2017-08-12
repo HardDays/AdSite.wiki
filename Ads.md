@@ -25,6 +25,8 @@ agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
 * 200 - Ok:
 `"{
 
+  "total_count" : 123,
+
   ads": [
 
   {
