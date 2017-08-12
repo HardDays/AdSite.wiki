@@ -111,7 +111,7 @@ agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
 * 403 - Forbidden
 
 # Rate:
-**Route:** /users/rate/:id
+**Route:** /users/rate
 
 **Request:** POST
 
@@ -137,6 +137,113 @@ agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
 
 * 422 - Wrong parameters
 
+# Unrate:
+**Route:** /users/unrate
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+"user_id" : 1
+
+}
+
+**Results:**
+
+* 204 - Ok
+
+* 403 - Unauthorized
+
+* 422 - Wrong parameters
+
+# Like:
+**Route:** /users/like
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+"user_id" : 1
+
+}
+
+**Results:**
+
+* 200 - Ok
+
+* 409 - Already voted
+
+* 403 - Unauthorized
+
+* 422 - Wrong parameters
+
+# Unlike:
+**Route:** /users/unlike
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+{
+
+"user_id" : 1
+
+}
+
+**Results:**
+
+* 200 - Ok
+
+* 403 - Unauthorized
+
+* 422 - Wrong parameters
+
+# Get likes:
+**Route:** /users/get_likes/:id
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+
+**Results:**
+
+* 200 - Ok
+
+{
+
+[
+  {
+
+        "id": 2,
+
+        "company_id": 3,
+
+        "user_id": 1,
+
+        "created_at": "2017-08-12T19:03:19.227Z",
+
+        "updated_at": "2017-08-12T19:03:19.227Z"
+   
+  }
+
+]
+
+}
+
+* 403 - Unauthorized
+
+* 422 - Wrong parameters
 
 # Get by id:
 **Route:** /users/info/:id
