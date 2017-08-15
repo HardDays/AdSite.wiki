@@ -111,7 +111,7 @@ agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
 * 403 - Forbidden
 
 # Get my rates:
-**Route:** /users/get_my_rate
+**Route:** /users/get_my_rates
 
 **Request:** GET
 
@@ -125,6 +125,7 @@ agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
 {
 
 [
+
   {
         "user_id": 1,
         "rate" : 3.3
@@ -247,9 +248,10 @@ agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
 {
 
 [
+
   {
-        "user_id": 1,
-  }
+        "user_id": 1
+  },
 
 ]
 
