@@ -110,6 +110,30 @@ agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
 
 * 403 - Forbidden
 
+# Get my rates:
+**Route:** /users/get_my_rate
+
+**Request:** GET
+
+**Headers:** [Authorization: token]
+
+
+**Results:**
+
+* 200 - Ok
+
+{
+
+[
+  {
+        "user_id": 1,
+        "rate" : 3.3
+  }
+
+]
+
+}
+
 # Rate:
 **Route:** /users/rate
 
@@ -208,10 +232,10 @@ agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
 
 * 422 - Wrong parameters
 
-# Get likes:
-**Route:** /users/get_likes/:id
+# Get my likes:
+**Route:** /users/get_my_likes
 
-**Request:** POST
+**Request:** GET
 
 **Headers:** [Authorization: token]
 
@@ -224,17 +248,7 @@ agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
 
 [
   {
-
-        "id": 2,
-
-        "company_id": 3,
-
         "user_id": 1,
-
-        "created_at": "2017-08-12T19:03:19.227Z",
-
-        "updated_at": "2017-08-12T19:03:19.227Z"
-   
   }
 
 ]
