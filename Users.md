@@ -5,7 +5,7 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** Example: ?offset=1&limit=10&name=nnn&address=addr&other_address=dsdsds&email=mail&opening_times=123&company_id=ff111&c_type=both&sub_categories[]=fintech&sub_category[]=crowdfunding&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF
+**Params:** Example: ?offset=1&limit=10&name=nnn&address=addr&other_address=dsdsds&email=mail&opening_times=123&company_id=ff111&c_type=both&sub_categories[]=fintech&sub_category[]=crowdfunding&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF&user_name=vasya petrov&user_email=admim
 
 Possible values for
 
@@ -18,6 +18,8 @@ sub_categories: "classique", "e_brooker", "fintech" , "crowdfunding" , "lendfund
 expertises : "credit", "retraite", "placement", "allocation", "epargne", "investissement", "defiscalisation", "immobilier", "assurance", "investissement_plaisir"
 
 agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
+
+user_name - user space to divide first and last name
 
 **Results:**
 
