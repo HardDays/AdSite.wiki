@@ -131,7 +131,7 @@ Possible values for:
 
     "ncategory" : 'toutes' | 'finance' | 'ecologique' | 'immobilier' | 'plaisir' | null
 
-    "ntype" : 'standart' | 'premium'
+    "ntype" : 'standart' | 'premium' | null
 
 }
 `
