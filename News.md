@@ -114,9 +114,6 @@ agrements : "CJA", "CIF", "Courtier", "IOSB", "Carte_T"
 
 Possible values for:
 
-ncategory: 'toutes' | 'finance' | 'ecologique' | 'immobilier' | 'plaisir'
-
-ntype: 'standart' | 'premium'
 
 `
 {
@@ -132,9 +129,9 @@ ntype: 'standart' | 'premium'
 
     "links" : "link1, link2, link3",
 
-    "ncategory" : "toutes",
+    "ncategory" : 'toutes' | 'finance' | 'ecologique' | 'immobilier' | 'plaisir' | null
 
-    "ntype" : "standart"
+    "ntype" : 'standart' | 'premium'
 
 }
 `
