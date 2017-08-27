@@ -5,9 +5,11 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** Example: ?offset=1&limit=10&name=nnn&address=addr&other_address=dsdsds&email=mail&opening_times=123&company_id=ff111&c_type=both&sub_categories[]=fintech&sub_category[]=crowdfunding&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF&user_name=vasya petrov&user_email=admim
+**Params:** Example: ?offset=1&limit=10&name=nnn&address=addr&other_address=dsdsds&email=mail&opening_times=123&company_id=ff111&c_type=both&sub_categories[]=fintech&sub_category[]=crowdfunding&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF&user_name=vasya petrov&user_email=admim&pcategory[]=comptables
 
 Possible values for
+
+pcategory: 'tous', 'assureurs', 'avocats', 'patrimoine', 'prets', 'comptables', 'notaires', 'immobilier'
 
 c_type: "concepteur" | "conseiller" | "both"
 
@@ -47,6 +49,8 @@ user_name - user space to divide first and last name
     "created_at": "2017-06-03T13:41:19.778Z",
 
     "updated_at": "2017-06-03T13:41:19.778Z",
+
+    "pcategory": null,
 
     "company": {
 
@@ -449,6 +453,8 @@ user_name - user space to divide first and last name
     "last_name": null,
 
     "phone": null,
+
+    "pcategory": 'tous' | 'assureurs' | 'avocats' | 'patrimoine' | 'prets' | 'comptables' | 'notaires' | 'immobilier' | null
 
   },
 
