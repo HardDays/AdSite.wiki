@@ -566,6 +566,108 @@ company, agrements, expertises - optional, if it's investor user
 
 * 422 - Wrong parameters
 
+# Change password: 
+**Route:** /users/change_password
+
+**Request:** PUT
+
+**Headers:** [Authorization: token]
+
+**Body:**
+
+`{
+
+  "old_password" : "ssddsds",  
+  "new_password" : "dsdssdds"
+
+}`
+
+**Results:**
+
+* 200 - Ok:
+
+`{
+
+  "user": {
+
+    "email": "admin",
+
+    "first_name": null,
+
+    "last_name": null,
+
+    "phone": null,
+
+  },
+
+`{
+    "id": 1,
+
+    "email": "admin",
+
+    "first_name": null,
+
+    "last_name": null,
+
+    "phone": null,
+
+    "created_at": "2017-06-03T13:41:19.778Z",
+
+    "updated_at": "2017-06-03T13:41:19.778Z",
+
+    "company": {
+
+    "id": 24,
+
+    "name": "sddsds",
+
+    "address": null,
+
+    "other_address": null,
+
+    "email": null,
+
+    "phone": null,
+
+    "opening_times": null,
+
+    "company_id": null,
+
+    "description": null,
+
+    "links": null,
+
+    "created_at": "2017-06-04T10:41:03.401Z",
+
+    "updated_at": "2017-06-04T10:41:03.401Z",
+
+    "image_id": 1,
+
+    "user_id": 7,
+
+    "sub_category_id": 3,
+
+    "c_type_id": 3,
+
+    "c_type": "both",
+
+    "sub_category": "fintech"
+
+    "agrements": [
+         "CJA"
+    ],
+
+    "expertises": [
+      "credit",
+      "retraite"
+    ]
+
+  }
+
+}`
+
+* 403 -Forbidden
+
 # Update: 
 **Route:** /users/update/:id
 
