@@ -5,7 +5,7 @@
 
 **Headers:** [Authorization: token]
 
-**Params:** Example: ?offset=1&limit=10&title=nnn&description=ffff&c_type=both&sub_categories[]=fintech&sub_category[]=crowdfunding&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF&ncategory[]=toutes&ntype[]=premium&subtitle=kek
+**Params:** Example: ?offset=1&limit=10&title=nnn&description=ffff&c_type=both&sub_categories[]=fintech&sub_category[]=crowdfunding&expertises[]=credit&expertises[]=retraite&agrements[]=CJA&agrements[]=CIF&ncategory[]=toutes&ntype[]=premium&subtitle=kek&user_id=1
 
 Possible values for
 
