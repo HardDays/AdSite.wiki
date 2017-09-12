@@ -31,3 +31,20 @@
 * 401 - Unauthorized
 
 * 403 - Forbidden
+
+# Grant admin access: 
+**Route:** /access/grant_admin_access/<user_id>
+
+**Request:** POST
+
+**Headers:** [Authorization: token]
+
+**Results:**
+
+* 200 - Ok:
+
+* 401 - Unauthorized
+
+* 403 - Forbidden
+
+* 404 - Not found
